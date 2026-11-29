@@ -1,9 +1,9 @@
 ---
-name: meeting-logger
-description: Log Jun's client meetings into HubSpot. Use after meetings, or when asked to log meetings or paste AI summaries into deals. Copies Zoom, Fireflies or Read AI summaries into the deal's meeting record and creates the deal if none exists.
+name: grant-engine-meeting-logger
+description: "Grant Engine: Log Jun's client meetings into HubSpot. Use after meetings, or when asked to log meetings or paste AI summaries into deals. Copies Zoom, Fireflies or Read AI summaries into the deal's meeting record and creates the deal if none exists."
 ---
 
-# Meeting logger (AI summary to HubSpot deal)
+# Grant Engine: Meeting logger (AI summary to HubSpot deal)
 
 Jun authorized these HubSpot writes: meeting notes, meeting-to-deal associations and new deals. Report in chat only. Use America/Denver time.
 

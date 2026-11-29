@@ -1,9 +1,9 @@
 ---
-name: funding-opportunity-post
-description: Write up funding opportunities (RFAs, NOFOs, BAAs, SBIR topics, challenges, accelerators, foundation calls) in Jun's #helpful-links Slack format. Use when Jun says "post this", shares a funding link, or a sweep finds a new for-profit-eligible call.
+name: grant-engine-funding-opportunity-post
+description: "Grant Engine: Write up funding opportunities (RFAs, NOFOs, BAAs, SBIR topics, challenges, accelerators, foundation calls) in Jun's #helpful-links Slack format. Use when Jun says \"post this\", shares a funding link, or a sweep finds a new for-profit-eligible call."
 ---
 
-# Funding opportunity post (#helpful-links)
+# Grant Engine: Funding opportunity post (#helpful-links)
 
 Channel: #helpful-links, `C01F7164X7A`.
 

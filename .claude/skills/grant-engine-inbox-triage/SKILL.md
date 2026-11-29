@@ -1,9 +1,9 @@
 ---
-name: inbox-triage
-description: Daily inbox triage for Jun's Gmail (jun@grantengine.com). Use when asked to triage the inbox, tell Jun what needs a reply, or mark emails that don't need Jun as read. Reports in chat only; never sends email.
+name: grant-engine-inbox-triage
+description: "Grant Engine: Daily inbox triage for Jun's Gmail (jun@grantengine.com). Use when asked to triage the inbox, tell Jun what needs a reply, or mark emails that don't need Jun as read. Reports in chat only; never sends email."
 ---
 
-# Daily inbox triage
+# Grant Engine: Daily inbox triage
 
 Follow CLAUDE.md for all email, meeting and contracting rules. Use America/Denver time.
 

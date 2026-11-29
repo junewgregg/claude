@@ -1,9 +1,9 @@
 ---
-name: delivery-handoff
-description: Run Grant Engine's three-email hand-off protocol (contracting, invoice trigger, delivery hand-off) when a client confirms scope, then move the deal to Verbal. Use when Jun says a client has confirmed, asks to trigger contracting, or asks for a delivery hand-off.
+name: grant-engine-delivery-handoff
+description: "Grant Engine: Run the three-email hand-off protocol (contracting, invoice trigger, delivery hand-off) when a client confirms scope, then move the deal to Verbal. Use when Jun says a client has confirmed, asks to trigger contracting, or asks for a delivery hand-off."
 ---
 
-# Hand-off protocol
+# Grant Engine: Hand-off protocol
 
 All three emails are Gmail drafts for Jun to review. Never send them. The exact required wording lives in CLAUDE.md under "Contracting and pricing". Copy it verbatim.
 
