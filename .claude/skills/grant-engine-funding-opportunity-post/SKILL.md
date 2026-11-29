@@ -33,5 +33,8 @@ Channel: #helpful-links, `C01F7164X7A`.
 - Link the title to the official page, never an email tracking or redirect link. Use WebSearch to find it if needed.
 - Use only facts from the email or the official page. If a fact comes from a secondary source, say so to Jun in chat.
 
+## Before writing
+- Check #helpful-links for an earlier post of the same funder. A new call from the same funder (e.g. CIRM CLIN2 vs the CIRM Data Science awards already posted) is a separate post. Tell Jun which one you posted.
+
 ## Blocked sites
 cirm.ca.gov and wellcomeleap.org are blocked in this environment. Use the funder's own email plus WebSearch snippets, and tell Jun which facts you could not confirm.
