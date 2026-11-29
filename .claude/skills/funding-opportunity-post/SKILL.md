@@ -1,0 +1,37 @@
+---
+name: funding-opportunity-post
+description: Write up funding opportunities (RFAs, NOFOs, BAAs, SBIR topics, challenges, accelerators, foundation calls) in Jun's #helpful-links Slack format. Use when Jun says "post this", shares a funding link, or a sweep finds a new for-profit-eligible call.
+---
+
+# Funding opportunity post (#helpful-links)
+
+Channel: #helpful-links, `C01F7164X7A`.
+
+## Draft or post
+- **Default:** one Slack draft (`slack_send_message_draft`) with all new items combined. Tell Jun it is in Slack Drafts & Sent.
+- **Post directly** with `slack_send_message` only when Jun explicitly says "post".
+- **Forward to another channel** only when Jun asks, e.g. "forward to #nof1 and ask Dan to run it". #nof1 is `C0B571KMMTN`; Dan Garcia is `<@U07SVP69CRG>`.
+
+## Filters
+- Include only calls where for-profit companies (small businesses or startups) can apply as lead. Drop academic-only, nonprofit-only, fellowship, training and institution-only calls.
+- Include only calls with a future deadline.
+- Skip webinars, events, newsletters without a specific call, and anything already posted. Search or read #helpful-links first.
+- If company eligibility is unclear after checking the official page, list the call in chat instead of drafting it. If Jun still says post, word eligibility neutrally and point to the page. Never claim companies are eligible without a source.
+
+## Format (match Jun's previous posts)
+```
+*[Program title](official program or solicitation URL)*
+• Funder/program: ...
+• Summary: ...
+• Budget: ... (say "Not stated" when unknown)
+• Key dates: ... *deadline in bold*
+• Eligibility: ... (companies are eligible)
+• Key topic areas:
+    ◦ ...
+• Notes: ... (optional)
+```
+- Link the title to the official page, never an email tracking or redirect link. Use WebSearch to find it if needed.
+- Use only facts from the email or the official page. If a fact comes from a secondary source, say so to Jun in chat.
+
+## Blocked sites
+cirm.ca.gov and wellcomeleap.org are blocked in this environment. Use the funder's own email plus WebSearch snippets, and tell Jun which facts you could not confirm.
