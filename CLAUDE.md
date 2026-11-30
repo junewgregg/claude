@@ -37,6 +37,9 @@ Jun Gregg is Grant Strategy and Product Funding Executive at Grant Engine (jun@g
 - Oct 31 was the January cutoff, extended for close partners depending on scope and readiness.
 - The success fee increases after the January cycle (5% to 6% for full writing).
 
+## Award records
+- Don't infer which awards are Jun's from initials in NoA Tracking.xlsx (Dropbox: 2. Program Management/NoA); the PM column is unreliable. Use Jun's own list (she circled hers on Nov 29) or ask, and keep awarded vs not funded vs pending separate.
+
 ## HubSpot
 - Deal names put the company first ("[Company] - [scope]"); prefix "FARM - " for existing clients.
 - Main pipeline 15a215a3-bc01-4332-b5fd-ebd2f254d6f4. Jun's owner ID: 83555331.
