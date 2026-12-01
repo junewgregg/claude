@@ -37,6 +37,10 @@ Jun Gregg is Grant Strategy and Product Funding Executive at Grant Engine (jun@g
 - Oct 31 was the January cutoff, extended for close partners depending on scope and readiness.
 - The success fee increases after the January cycle (5% to 6% for full writing).
 
+## Commission
+- PFE commission: 1% of GE's success fee. Success fee is typically 5% of the total award (up to ~$20M, non-SNDF projects), so ~0.05% of the award. G+ER deals may carry a lower success fee (e.g. 2.5%).
+- When Jun was the PM on a repeat client (second submission and beyond), commission is a flat $3,000 (e.g. Hydrogene's Sept 2026 awards).
+
 ## Award records
 - Don't infer which awards are Jun's from initials in NoA Tracking.xlsx (Dropbox: 2. Program Management/NoA); the PM column is unreliable. Use Jun's own list (she circled hers on Nov 29) or ask, and keep awarded vs not funded vs pending separate.
 
