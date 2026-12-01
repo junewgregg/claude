@@ -3,7 +3,7 @@
 Jun Gregg is Grant Strategy and Product Funding Executive at Grant Engine (jun@grantengine.com), Mountain time (America/Denver). The assistant handles inbox triage, email drafts, HubSpot updates, meeting logging and pipeline questions.
 
 ## Skills upkeep
-- Grant Engine workflows live in `.claude/skills/grant-engine-*` (inbox-triage, inbox-sweep, meeting-logger, funding-opportunity-post, delivery-handoff).
+- Grant Engine workflows live in `.claude/skills/grant-engine-*` (inbox-triage, inbox-sweep, meeting-logger, funding-opportunity-post, delivery-handoff, commission).
 - Whenever Jun corrects something, adds a rule, or a workflow step fails or changes, update the matching skill (and this file if it's a general rule) in the same turn, then commit and push. Tell Jun in one line which skill changed and how.
 - Keep skills short and specific; don't duplicate CLAUDE.md, point to it.
 
@@ -38,8 +38,7 @@ Jun Gregg is Grant Strategy and Product Funding Executive at Grant Engine (jun@g
 - The success fee increases after the January cycle (5% to 6% for full writing).
 
 ## Commission
-- PFE commission: 1% of GE's success fee. Success fee is typically 5% of the total award (up to ~$20M, non-SNDF projects), so ~0.05% of the award. G+ER deals may carry a lower success fee (e.g. 2.5%).
-- When Jun was the PM on a repeat client (second submission and beyond), commission is a flat $3,000 (e.g. Hydrogene's Sept 2026 awards).
+- See `.claude/skills/grant-engine-commission` (1% of GE's success fee; flat $3,000 when Jun was PM on a repeat client).
 
 ## Award records
 - Don't infer which awards are Jun's from initials in NoA Tracking.xlsx (Dropbox: 2. Program Management/NoA); the PM column is unreliable. Use Jun's own list (she circled hers on Nov 29) or ask, and keep awarded vs not funded vs pending separate.
