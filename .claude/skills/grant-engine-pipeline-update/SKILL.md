@@ -12,6 +12,6 @@ HubSpot open deals, owner 83555331, excluding the Partners and Investors pipelin
 
 ## Rows
 - **Closing + Developing Pipeline:** count of deals in Closing + Developing (confirm with Jun if last week's value looks like a different basis).
-- **Hot's and Priorities**, split into Core: Phase I, Core: Phase II/FT, SNDF (does NOT count 2x PhII; 100% convert to Fulls). Hot = Closing plus clearly active Developing deals for the next cycles. **G+ER deals never count as hot** (Jun 12/1).
+- **Hot's and Priorities**, split into Core: Phase I, Core: Phase II/FT, SNDF (does NOT count 2x PhII; 100% convert to Fulls). Hot = only deals where Jun has very active, two-way communication with the client right now (recent client emails/meetings; check Gmail and calendar for the last ~3 weeks), not just stage. Verbal/contracted deals aren't "hot pipeline". **G+ER deals never count as hot** (Jun 12/1). List candidates with no recent activity separately so Jun can add any handled by phone.
 - **New Closings forecast, Flagship only** and **G+ER, hourly, 3rd subs, etc.**: deals expected to contract from today (Verbal, Closing, hottest Developing). List the deals behind each number.
 - Flag stale submit dates and $0 amounts for cleanup.
