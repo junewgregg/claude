@@ -31,3 +31,9 @@ Jun authorized these HubSpot writes: meeting notes, meeting-to-deal associations
    - If no meeting record exists, create one from the calendar times.
 5. **Leave existing deals alone.** Never send email. Never change stages, amounts or names of existing deals.
 6. **Report.** List each meeting logged with its deal name, each deal created, and each meeting skipped with the reason. If nothing is new: "Meeting log: nothing new". Push only when a deal was created.
+
+## Follow-up email after an intro meeting
+- When Jun asks for a follow-up email with the "NDA and PFS", attach the NDA ("GE confidentiality agreement - Company.docx") and the "Grant Engine Product Funding Strategy Questionnaire.docx". Copy both from Jun's most recent sent email that has them (search `in:sent NDA questionnaire has:attachment`), for example the Telostrand email of Nov 3, 2026.
+- Subject: "[Company] + Grant Engine | NDA and questionnaire as promised". Send to every external attendee, BCC HubSpot.
+- Body: thank them; name 2 or 3 specifics and funding fits from the meeting; list numbered next steps (NDA, PFS, then a call); include pricing only if it was quoted in the meeting. Don't offer times.
+- If an external attendee has no HubSpot contact, ask Jun before creating one. When Jun approves, link the new contact to the company, the deal and the meeting.
