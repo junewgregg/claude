@@ -3,7 +3,7 @@
 Jun Gregg is Grant Strategy and Product Funding Executive at Grant Engine (jun@grantengine.com), Mountain time (America/Denver). The assistant handles inbox triage, email drafts, HubSpot updates, meeting logging and pipeline questions.
 
 ## Skills upkeep
-- Grant Engine workflows live in `.claude/skills/grant-engine-*` (inbox-triage, inbox-sweep, meeting-logger, funding-opportunity-post, delivery-handoff, commission).
+- Grant Engine workflows live in `.claude/skills/grant-engine-*` (inbox-triage, inbox-sweep, meeting-logger, funding-opportunity-post, delivery-handoff, commission, pipeline-update).
 - Whenever Jun corrects something, adds a rule, or a workflow step fails or changes, update the matching skill (and this file if it's a general rule) in the same turn, then commit and push. Tell Jun in one line which skill changed and how.
 - Keep skills short and specific; don't duplicate CLAUDE.md, point to it.
 
