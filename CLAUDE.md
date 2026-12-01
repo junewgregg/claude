@@ -19,6 +19,7 @@ Jun Gregg is Grant Strategy and Product Funding Executive at Grant Engine (jun@g
 ## Meetings
 - Don't offer Jun's time in drafts unless Jun asks.
 - When Jun asks to offer her meeting link, use https://meetings.hubspot.com/jun-wang-gregg, embedded in the text (for example "pick a time that works for you here").
+- For calls with both Sam and Jun, use the joint link https://meetings.hubspot.com/jun-wang-gregg/meeting-sam-and-jun.
 - Jun only meets 9:00 AM to 2:00 PM MT on weekdays. Check all of Jun's calendars and every GE attendee's calendar before proposing times.
 - Never offer SME times until the SME is confirmed.
 - Calendar invites for review: create on jun@grantengine.com titled "[DRAFT] ...", no attendees.
