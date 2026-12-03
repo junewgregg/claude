@@ -7,10 +7,14 @@ description: "Grant Engine: Write up funding opportunities (RFAs, NOFOs, BAAs, S
 
 Channel: #helpful-links, `C01F7164X7A`.
 
-## Draft or post
-- **Default:** one Slack draft (`slack_send_message_draft`) with all new items combined. Tell Jun it is in Slack Drafts & Sent.
-- **Post directly** with `slack_send_message` only when Jun explicitly says "post".
-- **Forward to another channel** only when Jun asks, e.g. "forward to #nof1 and ask Dan to run it". #nof1 is `C0B571KMMTN`; Dan Garcia is `<@U07SVP69CRG>`.
+## Draft, never post (Jun 12/3)
+- Always create a Slack draft (`slack_send_message_draft`) in #helpful-links for Jun to review, even when Jun says "post". Never use `slack_send_message` for these posts. Tell Jun it is in Slack Drafts & Sent.
+- Combine all new items into one draft. Only one attached draft per channel is allowed: if one already exists, tell Jun and give the text in chat.
+- Forward to another channel only when Jun asks, e.g. "forward to #nof1 and ask Dan to run it" (also as a draft). #nof1 is `C0B571KMMTN`; Dan Garcia is `<@U07SVP69CRG>`.
+
+## After every draft: HubSpot fit check (Jun 12/3)
+- Search HubSpot (read-only) for companies that could fit: deal names, deal descriptions and company names/descriptions matching the call's technology, disease and agency keywords. Exclude the Partners and Investors pipeline (897553176) imports.
+- In chat, list the likely fits with deal name, owner, stage and one line on why it fits. Flag Jun's own deals first. Say plainly if nothing fits.
 
 ## Filters
 - Include only calls where for-profit companies (small businesses or startups) can apply as lead. Drop academic-only, nonprofit-only, fellowship, training and institution-only calls.
