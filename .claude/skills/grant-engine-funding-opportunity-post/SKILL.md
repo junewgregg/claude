@@ -37,4 +37,4 @@ Channel: #helpful-links, `C01F7164X7A`.
 - Check #helpful-links for an earlier post of the same funder. A new call from the same funder (e.g. CIRM CLIN2 vs the CIRM Data Science awards already posted) is a separate post. Tell Jun which one you posted.
 
 ## Blocked sites
-cirm.ca.gov, wellcomeleap.org, madrona.com, energy.gov and nuttallwomenshealth.org are blocked in this environment. Use the funder's own email plus WebSearch snippets, and tell Jun which facts you could not confirm.
+cirm.ca.gov, wellcomeleap.org, madrona.com, energy.gov, nuttallwomenshealth.org and rrpv.org are blocked in this environment. Use the funder's own email plus WebSearch snippets, and tell Jun which facts you could not confirm.
