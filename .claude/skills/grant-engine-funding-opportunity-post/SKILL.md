@@ -15,7 +15,7 @@ Channel: #helpful-links, `C01F7164X7A`.
 ## After every draft: HubSpot fit check (Jun 12/3)
 - Search HubSpot (read-only) for companies that could fit: deal names, deal descriptions and company names/descriptions matching the call's technology, disease and agency keywords. Exclude the Partners and Investors pipeline (897553176) imports.
 - In chat, list the likely fits with deal name, owner, stage and one line on why it fits. Flag Jun's own deals first. Say plainly if nothing fits.
-- When Jun asks to email a fit about a call, draft it to the PM/SME on the company (e.g. Madhav, as a reply on the SME request thread) to vet the fit first, not to the client. Include the call link, why it fits, concerns (eligibility, scope gaps) and key dates. (Jun 12/3)
+- Emailing fits (Jun 12/3): for Jun's own prospects, draft to the client and cc the SME (e.g. Madhav), BCC HubSpot. For existing clients in delivery, draft to the GE PM on the account (find "PM Name" in the delivery team's scope email), cc the PFE; Jun decides whether to raise it with the client. Include the call link, why it fits, concerns and key dates.
 
 ## Filters
 - Include only calls where for-profit companies (small businesses or startups) can apply as lead. Drop academic-only, nonprofit-only, fellowship, training and institution-only calls.
